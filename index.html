@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#006c72">
+  <meta name="referrer" content="no-referrer">
+  <title>點交單分算項目設定｜雲代書操作手冊</title>
+  <meta name="description" content="從「各項設定 → 分算項目」設定水費、電費、瓦斯費固定 60 天，管理費按月分算。附實際操作畫面與 12 月、2 月列印範例。">
+  <link rel="canonical" href="https://hsuchienpin.github.io/cloudland-handover-guide/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="雲代書操作手冊">
+  <meta property="og:title" content="雲代書｜點交單分算項目設定">
+  <meta property="og:description" content="水電瓦斯費固定 60 天，管理費依當月實際天數。看圖完成設定、套用到案件並核對列印結果。">
+  <meta property="og:url" content="https://hsuchienpin.github.io/cloudland-handover-guide/">
+  <meta property="og:image" content="https://hsuchienpin.github.io/cloudland-handover-guide/images/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="雲代書點交單分算項目設定圖文教學">
+  <link rel="icon" type="image/svg+xml" href="images/calendar.svg">
+  <link rel="stylesheet" href="guide.css">
+  <script src="guide.js" defer></script>
+</head>
+<body id="top">
+  <a href="#start" class="skip">跳到操作步驟</a>
+  <header>
+    <div class="bar shell">
+      <div class="brand"><svg aria-hidden="true" class="mark" width="36" height="36" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#006c72"/><path d="M14 28H11A6 6 0 0 1 11 16A9.5 9.5 0 0 1 29 15A6.5 6.5 0 0 1 29 28H26M16 24l4-4 4 4M20 20v11" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>雲代書<span>操作手冊</span></div>
+      <a class="pdf" href="print.pdf"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>列印版 PDF</a>
+    </div>
+    <div class="banner">
+      <div class="shell hero">
+        <p class="path"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h10m4 0h4M3 17h4m4 0h10"/><circle cx="15" cy="7" r="2.5"/><circle cx="9" cy="17" r="2.5"/></svg>各項設定 <span>→</span> 分算項目</p>
+        <h1>點交單分算項目設定</h1>
+        <p class="lead">水費、電費、瓦斯費的分母<strong>固定 60 天</strong>。<br>管理費依<strong>起日當月實際天數</strong>計算。</p>
+        <img class="art" src="images/calendar.svg" alt="" width="366" height="194">
+      </div>
+    </div>
+  </header>
+  <nav aria-label="跳到指定步驟"><div class="shell links">
+    <a href="#utilities">水電瓦斯</a><a href="#management">管理費</a><a href="#case">套用案件</a><a href="#print">核對列印</a>
+  </div></nav>
+  <main class="shell">
+    <section id="start">
+      <h2><span>01</span>開啟分算項目管理</h2>
+      <p>前往<strong>「各項設定」→「分算項目」</strong>。找到要調整的項目，按右側的<strong>「編輯」</strong>。</p>
+      <figure>
+          <a class="picture" href="images/settings.png" aria-label="放大查看分算項目管理清單">
+            <img src="images/settings.png" width="2400" height="726" alt="編號 3 至 6 依序是電費、水費、瓦斯費和管理費，右側各有編輯按鈕。" fetchpriority="high" decoding="async">
+          </a>
+          <figcaption><span>分算項目管理清單</span><span class="expand"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>點圖放大</span></figcaption>
+        </figure>
+      <p class="tip">預設值只套用到<strong>新建的點交單</strong>。已儲存的點交單會保留原設定和金額。</p>
+      <p class="sub">若只想調整分母，保留原來的日期和首日設定即可。以下範例也指定了日期區間，並計入首日。</p>
+    </section>
+    <section id="utilities">
+      <h2><span>02</span>水電瓦斯費固定 60 天</h2>
+      <div class="split">
+        <div>
+          <p>先按「電費」右側的「編輯」，依下列方式設定。</p>
+          <dl>
+            <div><dt>預設日期區間</dt><dd>起日自填，迄日帶入分算日</dd></div>
+            <div><dt>天數分母</dt><dd>選「固定」，輸入 <strong>60</strong> 天</dd></div>
+            <div><dt>是否含首日</dt><dd>選「含首日」</dd></div>
+          </dl>
+          <p>確認下方的試算範例，按<strong>「儲存」</strong>。回到清單後，將<strong>水費、瓦斯費</strong>也依相同步驟分別設定並儲存。</p>
+        </div>
+        <figure>
+          <a class="picture" href="images/electricity.png" aria-label="放大查看電費設定與試算">
+            <img src="images/electricity.png" width="1420" height="1228" alt="電費選固定 60 天並計入首日。電費 1,200 元，分算 15 天為 300 元。" loading="lazy" decoding="async">
+          </a>
+          <figcaption><span>電費設定與試算</span><span class="expand"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>點圖放大</span></figcaption>
+        </figure>
+      </div>
+      <p class="tip"><strong>60 天是計算用的分母。</strong>分算幾天取決於帳單起日、分算日及是否含首日。本例從 12 月 1 日算到 15 日，含首日共 15 天。</p>
+    </section>
+    <section id="management">
+      <h2><span>03</span>管理費按月分算</h2>
+      <div class="split">
+        <div>
+          <p>按「管理費」右側的「編輯」。本例從當月 1 日算到交屋日。</p>
+          <dl>
+            <div><dt>預設日期區間</dt><dd>當月 1 日至分算日</dd></div>
+            <div><dt>天數分母</dt><dd>選「<strong>起日當月實際天數</strong>」</dd></div>
+            <div><dt>是否含首日</dt><dd>選「含首日」</dd></div>
+          </dl>
+          <p>確認試算後按<strong>「儲存」</strong>。分母會隨起日所在的月份自動調整，無須每月重設。</p>
+        </div>
+        <figure>
+          <a class="picture" href="images/management.png" aria-label="放大查看管理費設定與試算">
+            <img src="images/management.png" width="1420" height="1176" alt="管理費 3,100 元，以 12 月的 31 天為分母，分算 15 天為 1,500 元。" loading="lazy" decoding="async">
+          </a>
+          <figcaption><span>管理費設定與試算</span><span class="expand"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>點圖放大</span></figcaption>
+        </figure>
+      </div>
+      <p class="tip">若管理費的預設日期區間仍選「沿用原有日期規則」，請在點交單自行填寫管理費的起迄日。</p>
+    </section>
+    <section id="case">
+      <h2><span>04</span>套用到新點交單</h2>
+      <p>開啟「案件資料」中的「點交單」。以下用 2026 年 12 月 15 日交屋的案件示範。</p>
+      <ol>
+        <li>分算日類型選「交屋日」，輸入西元日期 <strong>2026/12/15</strong>，按<strong>「將日期帶往各分算」</strong>。</li>
+        <li>按<strong>「取得金額」</strong>帶入案件中的水電瓦斯費。依各張帳單填寫起日，本例均為 12 月 1 日。再輸入管理費 3,100 元。</li>
+        <li>核對「日數／分母」。水電瓦斯費應顯示 <strong>15／60</strong>，管理費應勾選「按月」，顯示 <strong>15／31</strong>。</li>
+        <li>確認分算金額與補貼人，再按頁面下方的<strong>「儲存」</strong>。</li>
+      </ol>
+      <figure>
+          <a class="picture" href="images/sheet.png" aria-label="放大查看點交單的日期與金額分算">
+            <img src="images/sheet.png" width="2040" height="952" alt="分算日為 2026 年 12 月 15 日，電費 300 元、水費 150 元、瓦斯費 225 元及管理費 1,500 元，補貼人皆選買方。" loading="lazy" decoding="async">
+          </a>
+          <figcaption><span>點交單的日期與金額分算</span><span class="expand"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>點圖放大</span></figcaption>
+        </figure>
+      <details><summary>只有這筆案件的天數不同，怎麼調整？</summary>
+        <p>直接修改這筆點交單的起迄日或分母。手動修改分母後，該項會改用固定天數。重新勾選「按月」就會恢復依起日當月天數計算。</p>
+      </details>
+    </section>
+    <section id="print">
+      <h2><span>05</span>核對分算金額與列印結果</h2>
+      <p>下列兩例的帳單金額相同，都從當月 1 日算到 15 日，含首日共 15 天，由買方補貼賣方。</p>
+      <p class="formula">帳單金額 × 分算日數 ÷ 天數分母 ＝ 分算金額</p>
+      <div class="comparison">
+        <table>
+          <caption>2026 年分算金額比較<span>單位為元</span></caption>
+          <thead><tr><th scope="col">費用</th><th scope="col">帳單金額</th><th scope="col">12 月</th><th scope="col">2 月</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">電費</th><td>1,200</td><td>300</td><td>300</td></tr>
+            <tr><th scope="row">水費</th><td>600</td><td>150</td><td>150</td></tr>
+            <tr><th scope="row">瓦斯費</th><td>900</td><td>225</td><td>225</td></tr>
+            <tr><th scope="row">管理費</th><td>3,100</td><td>1,500</td><td>1,661</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row" colspan="2">買方應補貼</th><td>2,175</td><td>2,336</td></tr></tfoot>
+        </table>
+      </div>
+      <p>水電瓦斯費的分母固定為 60 天，兩個月的分算金額各為 675 元。管理費的分母隨月份變動，請對照下方兩張列印明細。</p>
+      <p>儲存後，在點交單上方選「列印為民國年」，按<strong>「一般版列印」</strong>。</p>
+      <p class="sub">本例只列印這四項費用。其他不需列印的項目，可在儲存前將該項「日數」設為 <strong>−1</strong>。</p>
+      <h3>12 月有 31 天</h3>
+      <p>管理費 3,100 × 15 ÷ 31 ＝ <strong>1,500 元</strong></p>
+      <figure>
+          <a class="picture" href="images/december.png" aria-label="放大查看民國 115 年 12 月列印明細">
+            <img src="images/december.png" width="1420" height="274" alt="管理費分算比例為 15／31，四項合計買方應補貼 2,175 元。" loading="lazy" decoding="async">
+          </a>
+          <figcaption><span>民國 115 年 12 月列印明細</span><span class="expand"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>點圖放大</span></figcaption>
+        </figure>
+      <h3>2 月有 28 天</h3>
+      <p>管理費 3,100 × 15 ÷ 28 ≈ <strong>1,661 元</strong></p>
+      <figure>
+          <a class="picture" href="images/february.png" aria-label="放大查看民國 115 年 2 月列印明細">
+            <img src="images/february.png" width="1420" height="274" alt="管理費分算比例為 15／28，四項合計買方應補貼 2,336 元。" loading="lazy" decoding="async">
+          </a>
+          <figcaption><span>民國 115 年 2 月列印明細</span><span class="expand"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>點圖放大</span></figcaption>
+        </figure>
+    </section>
+  </main>
+  <footer><div class="shell"><span>雲代書操作手冊</span><a href="#top">回到頂端 ↑</a></div></footer>
+  <dialog id="viewer" aria-labelledby="view-title" closedby="any">
+    <div class="toolbar"><h1 id="view-title">操作畫面</h1><form method="dialog"><button autofocus type="submit" aria-label="關閉放大畫面">關閉 <span aria-hidden="true">×</span></button></form></div>
+    <div class="canvas" tabindex="0" role="region" aria-label="放大畫面，可滑動查看細節"></div>
+    <p class="pan-hint">滑動畫面可查看其他欄位</p>
+    <div class="tools"><button type="button" id="less" aria-label="縮小圖片">−</button><button type="button" id="fit">符合螢幕</button><button type="button" id="more" aria-label="放大圖片">＋</button></div>
+  </dialog>
+</body>
+</html>
